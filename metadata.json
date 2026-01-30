@@ -1,0 +1,5 @@
+{
+  "name": "ArchFlow: Multi-Layer Architecture Visualizer",
+  "description": "A sophisticated architecture design tool that uses Gemini to transform natural language descriptions into interactive, multi-layered visual diagrams using D3.js.",
+  "requestFramePermissions": []
+}
